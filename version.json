@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "releaseNotes": "Mode direct : la discussion ne se referme plus juste après s’être ouverte. Quand WhatsApp passait par sa liste de discussions avant d’ouvrir la bonne, SeniorApp croyait la personne perdue dans WhatsApp et revenait à l’accueil. Nouveau : « Mode direct » (Paramètres, désactivé par défaut). Toucher un contact ouvre sa vraie discussion WhatsApp, tout de suite, avec tout son historique ; SeniorApp y ajoute ses gros boutons (Accueil, Audio, Vidéo en haut ; Écrire, Photo, Parler en bas) et plus rien n’est envoyé par un robot. Parler démarre un message vocal mains libres en un appui. Un diagnostic dans les Paramètres indique ce qui a été reconnu dans WhatsApp. Groupes : l’ouverture par le nom n’échoue plus quand WhatsApp tarde à afficher sa liste.",
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "releaseNotes": "SeniorApp n’a plus qu’un seul mode : toucher un contact ouvre toujours sa vraie discussion WhatsApp, avec tout son historique, et SeniorApp y ajoute ses gros boutons (Accueil, Audio, Vidéo en haut ; Écrire, Photo, Parler en bas). L’ancien écran de discussion de SeniorApp et l’envoi des messages par le robot sont supprimés, ainsi que l’import d’historique et le réglage « Mode direct ». La synchronisation ne lit plus que la liste des discussions de WhatsApp (contacts, groupes, dernier message, photos) : elle est plus rapide et n’ouvre aucune discussion. Le micro n’est plus demandé. Dans les réglages d’Android, l’accessibilité s’appelle maintenant « WhatsApp Senior », comme dans l’application.",
   "downloadUrl": "https://raw.githubusercontent.com/khalid10830/seniorapp-releases/main/SeniorApp.apk",
-  "sha256": "fd4895cd23a5db6c807380785c9ef07ff679d964dbb0f34bd023c2cf9e74b2fb"
+  "sha256": "156177aaecc59fc4daf2dada5c2ea543f8de34236088d376e0f41f71efa13dc0"
 }
