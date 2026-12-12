@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.19",
-  "releaseNotes": "Dans une discussion, les gros boutons du bas (ÉCRIRE / PARLER / PHOTO) restent affichés : la 1.0.18 pouvait les déplacer hors de l’écran juste après leur apparition. Pour l’aidant : le rapport technique contient maintenant un journal des derniers événements, pour comprendre un bouton qui disparaît.",
+  "versionCode": 21,
+  "versionName": "1.0.20",
+  "releaseNotes": "Sur les téléphones Samsung, les boutons ne disparaissent plus quelques secondes après l’ouverture de certaines discussions : les suggestions de Samsung qui s’affichent par-dessus WhatsApp ne sont plus prises pour une autre application. Les boutons AUDIO et VIDÉO réapparaissent dans les discussions avec une personne (WhatsApp 2.26.48). Plus de bandeau dessiné à côté de l’écran pendant qu’une discussion s’ouvre.",
   "downloadUrl": "https://raw.githubusercontent.com/khalid10830/seniorapp-releases/main/SeniorApp.apk",
-  "sha256": "db70403620775fc436147f768a106bb632c8b3e3f8b0ebcc7a4822117fb96e81"
+  "sha256": "1af53011c0aed84317a3059612f4e4bcaed5205d405d478284a4475cfe307fcd"
 }
