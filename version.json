@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.15",
-  "releaseNotes": "Petite retouche : sur l’accueil, le bouton d’installation « 3. Robot » s’appelle maintenant « 3. Boutons » (il ouvre l’accessibilité qui affiche les gros boutons sur WhatsApp). Rappel de la 1.0.14 : SeniorApp n’a plus qu’un seul mode, toucher un contact ouvre toujours sa vraie discussion WhatsApp avec les gros boutons de SeniorApp ; l’ancien écran de discussion, l’envoi par le robot et l’import d’historique sont supprimés, et la synchronisation ne lit plus que la liste des discussions.",
+  "versionCode": 17,
+  "versionName": "1.0.16",
+  "releaseNotes": "Grand changement : la personne n’utilise plus que WhatsApp. SeniorApp n’a plus d’écran d’accueil ni de synchronisation : il ajoute ses gros boutons directement sur WhatsApp (ACCUEIL, AUDIO, VIDÉO en haut d’une discussion ; ÉCRIRE, PHOTO, PARLER en bas), masque Actus, Communautés, Meta AI et le menu ⋮ sur la liste des discussions, et affiche le gros bouton RACCROCHER pendant les appels. ACCUEIL revient à la liste des discussions de WhatsApp. Les anciennes données de SeniorApp (contacts, messages, photos) sont effacées du téléphone. Les prochaines mises à jour arrivent par une notification : la toucher, puis « Mettre à jour ».",
   "downloadUrl": "https://raw.githubusercontent.com/khalid10830/seniorapp-releases/main/SeniorApp.apk",
-  "sha256": "d82f882f68ce3a6b068b39919a00e48e164fef2f0b56d84d2277e4a59d3c758c"
+  "sha256": "4d0eac0f94aaa90d856da077d434a59a21fdd488abca8ee1bad3bd0e8f3acd03"
 }
