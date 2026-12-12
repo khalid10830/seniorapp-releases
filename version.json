@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.23",
-  "releaseNotes": "Message sélectionné (appui long) : les émojis de réaction de WhatsApp sont cachés, la barre de titre de WhatsApp (flèche, vidéo, ⋮) est recouverte par ANNULER / TRANSFÉRER / SUPPRIMER, et les gros boutons du bas (ÉCRIRE, PHOTO, PARLER) restent affichés.",
+  "versionCode": 25,
+  "versionName": "1.0.24",
+  "releaseNotes": "Pendant un appel vidéo, le bouton IA / effets de WhatsApp (baguette magique) est caché. Le bouton pour retourner la caméra reste.",
   "downloadUrl": "https://raw.githubusercontent.com/khalid10830/seniorapp-releases/main/SeniorApp.apk",
-  "sha256": "6504c3eb3cf0f90f4a8756bbde8fde3a18ac29f739eded7afa65aaca5b2c99f2"
+  "sha256": "3f1df255c0059a8bc33d0455ced673cd29f8dfb8f2db99dc387087b86adda517"
 }
