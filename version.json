@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "releaseNotes": "Sur la liste des discussions, Meta AI et Muse sont maintenant masqués partout : bouton, onglet, barre « Demander à Meta AI ou rechercher » et leurs discussions. Dans une discussion, les boutons émoticônes et pièces jointes sont cachés pendant l’écriture. La barre ACCUEIL / AUDIO / VIDÉO ne disparaît plus quand on fait défiler les messages. Le bouton PARLER vise mieux le cadenas de WhatsApp pour enregistrer sans rester appuyé. Pour l’aidant : un bouton « Envoyer le rapport technique » dans les réglages aide à corriger un souci sans brancher le téléphone.",
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "releaseNotes": "Sur la liste des discussions, les onglets Actus et Communautés sont maintenant cachés sur tous les téléphones, ainsi que le bouton violet « Envoyer un message à l’IA ». Dans une discussion, les caches des émoticônes et des pièces jointes sont posés exactement sur les boutons, et la barre ÉCRIRE / PARLER / PHOTO revient quand le champ de message est vide. Les bandeaux suivent mieux le défilement des messages.",
   "downloadUrl": "https://raw.githubusercontent.com/khalid10830/seniorapp-releases/main/SeniorApp.apk",
-  "sha256": "4de794cffaf478f7fd29607210cd46eb6318b863a5075f55d58e7445938cf531"
+  "sha256": "149ce98299005ddd315f39a80225c5ad259ab4d529c1cb1128d0b5f2ae68d2d4"
 }
