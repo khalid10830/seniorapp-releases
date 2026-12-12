@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.22",
-  "releaseNotes": "Quand on appuie sur PARLER, « Le micro se prépare… » s’affiche, puis l’enregistrement montre un point rouge qui clignote, la durée et une barre qui défile. Quand on sélectionne un message (appui long), seuls trois gros boutons apparaissent : ANNULER, TRANSFÉRER, SUPPRIMER. Les mises à jour s’installent toutes seules à l’ouverture de SeniorApp, et la section Mise à jour est maintenant en haut.",
+  "versionCode": 24,
+  "versionName": "1.0.23",
+  "releaseNotes": "Message sélectionné (appui long) : les émojis de réaction de WhatsApp sont cachés, la barre de titre de WhatsApp (flèche, vidéo, ⋮) est recouverte par ANNULER / TRANSFÉRER / SUPPRIMER, et les gros boutons du bas (ÉCRIRE, PHOTO, PARLER) restent affichés.",
   "downloadUrl": "https://raw.githubusercontent.com/khalid10830/seniorapp-releases/main/SeniorApp.apk",
-  "sha256": "59421e5662bd5942e999d7bca69079dc3e0088c8505633435793c14dd43b35c4"
+  "sha256": "6504c3eb3cf0f90f4a8756bbde8fde3a18ac29f739eded7afa65aaca5b2c99f2"
 }
