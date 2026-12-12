@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.16",
-  "releaseNotes": "Grand changement : la personne n’utilise plus que WhatsApp. SeniorApp n’a plus d’écran d’accueil ni de synchronisation : il ajoute ses gros boutons directement sur WhatsApp (ACCUEIL, AUDIO, VIDÉO en haut d’une discussion ; ÉCRIRE, PHOTO, PARLER en bas), masque Actus, Communautés, Meta AI et le menu ⋮ sur la liste des discussions, et affiche le gros bouton RACCROCHER pendant les appels. ACCUEIL revient à la liste des discussions de WhatsApp. Les anciennes données de SeniorApp (contacts, messages, photos) sont effacées du téléphone. Les prochaines mises à jour arrivent par une notification : la toucher, puis « Mettre à jour ».",
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "releaseNotes": "Sur la liste des discussions, Meta AI et Muse sont maintenant masqués partout : bouton, onglet, barre « Demander à Meta AI ou rechercher » et leurs discussions. Dans une discussion, les boutons émoticônes et pièces jointes sont cachés pendant l’écriture. La barre ACCUEIL / AUDIO / VIDÉO ne disparaît plus quand on fait défiler les messages. Le bouton PARLER vise mieux le cadenas de WhatsApp pour enregistrer sans rester appuyé. Pour l’aidant : un bouton « Envoyer le rapport technique » dans les réglages aide à corriger un souci sans brancher le téléphone.",
   "downloadUrl": "https://raw.githubusercontent.com/khalid10830/seniorapp-releases/main/SeniorApp.apk",
-  "sha256": "4d0eac0f94aaa90d856da077d434a59a21fdd488abca8ee1bad3bd0e8f3acd03"
+  "sha256": "4de794cffaf478f7fd29607210cd46eb6318b863a5075f55d58e7445938cf531"
 }
