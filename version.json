@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.21",
-  "releaseNotes": "Sur la liste des discussions, le bouton violet de l’IA est maintenant caché aussi quand il flotte au-dessus d’une discussion. Les filtres (Toutes, Non lues, Favoris, Groupes) et l’appareil photo en haut de l’écran sont cachés. Le bouton PHOTO dans une discussion reste disponible.",
+  "versionCode": 23,
+  "versionName": "1.0.22",
+  "releaseNotes": "Quand on appuie sur PARLER, « Le micro se prépare… » s’affiche, puis l’enregistrement montre un point rouge qui clignote, la durée et une barre qui défile. Quand on sélectionne un message (appui long), seuls trois gros boutons apparaissent : ANNULER, TRANSFÉRER, SUPPRIMER. Les mises à jour s’installent toutes seules à l’ouverture de SeniorApp, et la section Mise à jour est maintenant en haut.",
   "downloadUrl": "https://raw.githubusercontent.com/khalid10830/seniorapp-releases/main/SeniorApp.apk",
-  "sha256": "d3cf0d54c9de09b937cd380f729f14ad5aea3bdccdf408b0497651cda3aa6ca0"
+  "sha256": "59421e5662bd5942e999d7bca69079dc3e0088c8505633435793c14dd43b35c4"
 }
