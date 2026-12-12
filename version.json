@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.20",
-  "releaseNotes": "Sur les téléphones Samsung, les boutons ne disparaissent plus quelques secondes après l’ouverture de certaines discussions : les suggestions de Samsung qui s’affichent par-dessus WhatsApp ne sont plus prises pour une autre application. Les boutons AUDIO et VIDÉO réapparaissent dans les discussions avec une personne (WhatsApp 2.26.48). Plus de bandeau dessiné à côté de l’écran pendant qu’une discussion s’ouvre.",
+  "versionCode": 22,
+  "versionName": "1.0.21",
+  "releaseNotes": "Sur la liste des discussions, le bouton violet de l’IA est maintenant caché aussi quand il flotte au-dessus d’une discussion. Les filtres (Toutes, Non lues, Favoris, Groupes) et l’appareil photo en haut de l’écran sont cachés. Le bouton PHOTO dans une discussion reste disponible.",
   "downloadUrl": "https://raw.githubusercontent.com/khalid10830/seniorapp-releases/main/SeniorApp.apk",
-  "sha256": "1af53011c0aed84317a3059612f4e4bcaed5205d405d478284a4475cfe307fcd"
+  "sha256": "d3cf0d54c9de09b937cd380f729f14ad5aea3bdccdf408b0497651cda3aa6ca0"
 }
