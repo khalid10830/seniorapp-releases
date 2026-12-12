@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.18",
-  "releaseNotes": "Sur la liste des discussions, les onglets Actus et Communautés sont maintenant cachés sur tous les téléphones, ainsi que le bouton violet « Envoyer un message à l’IA ». Dans une discussion, les caches des émoticônes et des pièces jointes sont posés exactement sur les boutons, et la barre ÉCRIRE / PARLER / PHOTO revient quand le champ de message est vide. Les bandeaux suivent mieux le défilement des messages.",
+  "versionCode": 20,
+  "versionName": "1.0.19",
+  "releaseNotes": "Dans une discussion, les gros boutons du bas (ÉCRIRE / PARLER / PHOTO) restent affichés : la 1.0.18 pouvait les déplacer hors de l’écran juste après leur apparition. Pour l’aidant : le rapport technique contient maintenant un journal des derniers événements, pour comprendre un bouton qui disparaît.",
   "downloadUrl": "https://raw.githubusercontent.com/khalid10830/seniorapp-releases/main/SeniorApp.apk",
-  "sha256": "149ce98299005ddd315f39a80225c5ad259ab4d529c1cb1128d0b5f2ae68d2d4"
+  "sha256": "db70403620775fc436147f768a106bb632c8b3e3f8b0ebcc7a4822117fb96e81"
 }
